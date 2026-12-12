@@ -3,19 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
   <title>Privacy Policy</title>
   <style>
-    body{font-family:Arial,sans-serif;background:#0b1020;color:#edf2ff;max-width:640px;margin:60px auto;padding:0 20px;line-height:1.7}
+    body{font-family:Arial,sans-serif;background:#0b1020;color:#edf2ff;max-width:720px;margin:60px auto;padding:0 20px 60px;line-height:1.7}
+    h1{margin-bottom:4px}
+    h2{font-size:1.15rem;margin-top:36px;margin-bottom:6px}
     a{color:#5bc0eb}
-    p{color:#b9c4dd}
+    p,li{color:#b9c4dd}
+    ul{padding-left:22px}
+    li{margin-bottom:6px}
+    .meta{color:#8693b3;font-size:.9rem}
   </style>
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>To deliver downloaded assets faster, the bot stores them in a cache for a long period of time.</p>
-  <p>The bot may process basic Discord data such as user IDs and server IDs to operate and prevent abuse. We do not sell your data.</p>
-  <p>Discord and other third-party services used to run the bot handle data under their own policies.</p>
-  <p>Last updated: October 2026</p>
+  <p class="meta">Last updated: December 12, 2026</p>
+
+  <p>This policy explains what the Asset Downloader Bot ("the bot") collects, why it collects it, how long it keeps it, and who can see it. The bot is run by an independent developer and is not affiliated with Roblox or Discord.</p>
+
+  <h2>What the bot collects</h2>
+  <ul>
+    <li><strong>Discord identifiers.</strong> Your user ID, username and display name, and the ID of the server and channel where you use a command. Role IDs are read while a command runs to apply a server's settings and are not stored.</li>
+    <li><strong>Command input.</strong> What you enter into commands, such as asset IDs, versions, place IDs, search terms, usernames and links. For the message commands (Download assets from message and Asset info from message), this includes the text of the message you select, including embed text.</li>
+    <li><strong>Download history.</strong> For each download: asset ID, version, asset name, file size and time. The bot keeps your most recent 100 entries. You see them with /history, and the bot uses them to suggest IDs while you type.</li>
+    <li><strong>Usage records.</strong> Daily counters of downloaded data and assets per user ID, used to enforce limits. The bot also records the time, type, size and duration of each request together with your user ID, and the time your account first used the bot, for operating and improving the service.</li>
+    <li><strong>Restriction records.</strong> If an account is restricted for abuse, the bot stores its user ID and the time it may try again.</li>
+    <li><strong>Server settings.</strong> If a server administrator uses /settings: the server ID and the channel and role IDs they choose, plus their private-reply rules and download log channel.</li>
+  </ul>
+
+  <h2>How the information is used</h2>
+  <p>To run the commands you ask for, apply limits and cooldowns, show you your history, apply server settings, prevent abuse, fix errors, and deliver frequently requested assets faster. We do not sell your data or use it for advertising.</p>
+
+  <h2>Operator log</h2>
+  <p>Each command you run is sent to a private log channel that only the developer can see. The entry contains the command name, your username, display name and user ID, and the command input (the first 1000 characters). For message commands, that input includes the text of the message you selected, so please do not use them on messages that contain private information.</p>
+
+  <h2>Messages</h2>
+  <p>The bot does not store the messages it sees. It acts only on messages you explicitly select with a message command, and on messages posted in the specific threads where the developer has enabled asset search.</p>
+
+  <h2>Cache and file storage</h2>
+  <p>To deliver assets faster, the bot keeps the files it downloads in a cache for a long period of time and reuses them for later requests, including requests from other users. Cached files are public Roblox assets and are not linked to your account in the cache itself. For frequently requested groups of assets, copies of the delivered files may also be stored as Discord messages in an account operated by the developer so they can be sent again quickly.</p>
+  <p>If a download is too large for Discord, the bot uploads the archive to a free file host (file.io, tmpfiles.org, catbox.moe or 0x0.st) and sends you the link. Anyone who has the link can open it, and each host applies its own retention rules.</p>
+
+  <h2>Server administrators and the download log</h2>
+  <p>If an administrator turns on the download log, the bot posts a message to the channel they chose for each download in that server. It contains the user who ran the command (as a mention), the channel, the asset IDs and the size. Everyone who can see that channel can see these messages. Administrators are responsible for telling their members about it.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li><strong>Discord</strong> delivers the commands and messages and handles that data under its own policies.</li>
+    <li><strong>Roblox</strong> receives the asset IDs, search terms, usernames and other values needed to answer a request. The bot uses an account owned by the developer. It never asks for your Roblox login, password or cookie.</li>
+    <li><strong>roproxy.com</strong>, a public mirror of Roblox's APIs, may receive the same requests when it is used to answer them faster or when Roblox is unavailable.</li>
+    <li><strong>File hosts</strong> listed above receive the archive when a download is too large for Discord.</li>
+  </ul>
+
+  <h2>Temporary data</h2>
+  <p>Some information is kept only in memory and is cleared when the bot restarts: cooldown timers, search and lookup results (up to 10 minutes), and the state behind buttons on result messages (up to 6 hours).</p>
+
+  <h2>How long data is kept</h2>
+  <p>Download history is limited to your latest 100 entries. The bot does not currently delete the other records on a schedule, so usage records, request records and cached assets are kept until they are removed on request or for maintenance. Server settings are kept until an administrator resets them with /settings or asks for deletion.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Ask the developer to delete the download history, usage records and restriction records linked to your Discord user ID.</li>
+    <li>Stop using the bot at any time. Server administrators can remove it from their server, and can clear its settings with the Reset all button in /settings.</li>
+    <li>Avoid the message commands on messages that contain information you do not want logged.</li>
+  </ul>
+
+  <h2>Security</h2>
+  <p>Data is stored on the developer's own systems and access is limited to the developer. No system is perfectly secure, so we cannot guarantee absolute security.</p>
+
+  <h2>Children</h2>
+  <p>The bot is not intended for anyone below the minimum age that Discord requires in their country.</p>
+
+  <h2>Changes and contact</h2>
+  <p>We may update this policy and will change the date above when we do. To ask a question or make a request about your data, contact the developer through Discord.</p>
+
   <p><a href="tos">Terms of Service</a></p>
 </body>
 </html>
